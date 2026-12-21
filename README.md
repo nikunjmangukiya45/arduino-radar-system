@@ -18,11 +18,20 @@ using Arduino Uno and Processing visualization.
 - Radar visualization
 - Serial communication
 
+
 ## Project Demonstration
 
-[Watch Radar Demo](./demo/)
+[Watch Radar Demo](./arduino%20radar%20system/demo/)
 
-[View Project Images](./images/)
+[View Project Images](./arduino%20radar%20system/images/)
+
+
+## Source Code
+
+[Arduino Code](./arduino%20radar%20system/Arduino_Radar/)
+
+[Processing Code](./arduino%20radar%20system/Radar_Display/)
+
 
 ## Hardware Components
 
@@ -31,11 +40,6 @@ using Arduino Uno and Processing visualization.
 - Servo motor
 - Breadboard
 - Jumper wires
-
-## Source Code
-
-- [Arduino Code](./Arduino_Radar/)
-- [Processing Code](./Radar_Display/)
 
 ## How to Run
 
