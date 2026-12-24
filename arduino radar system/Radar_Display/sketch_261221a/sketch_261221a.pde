@@ -12,6 +12,7 @@ final String BRAND_TEXT = "Nikunj Radar Project";
 Serial myPort;
 
 int iAngle = 0;
+
 int iDistance = 0;
 
 float pixsDistance;
